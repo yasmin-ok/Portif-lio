@@ -1,0 +1,178 @@
+.Menu {
+  background: rgb(71, 55, 109);
+  line-height: 100px;
+  color: white;
+  text-align: center;
+}
+
+.Menu a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-style: italic;
+  text-transform: uppercase;
+  transition: .5s
+}
+
+.Menu a:hover {
+  color: rgb(137, 208, 236);
+}
+
+.Sobre {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.sobre-texto {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 500px;
+  text-align: center;
+  margin-right: 40px;
+}
+
+.sobre-imagem {
+  display: inline-block;
+  text-align: center;
+  margin-left: 20px;
+}
+
+.sobre-imagem img {
+  width: 300px;
+  border-radius: 10%;
+}
+
+.Qualificações ul {
+  background-color: rgb(204, 194, 226);
+  border-radius: 30px;
+  color:  rgb(71, 55, 109);
+}
+
+.Qualificações {
+  padding: 20px 40px;
+}
+
+.Qualificações h2 {
+  color: rgb(0, 0, 0);
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #ffffff;
+
+}
+
+.Disciplinas a{
+  color: rgba(99, 54, 202, 0.863);
+  text-decoration: none;
+}
+
+.Disciplinas {
+  text-align: center;
+  padding: 80px 100px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Disciplinas h2{
+  color: rgb(71, 55, 109);
+}
+
+.Disciplinas h3 {
+  background: rgb(71, 55, 109);
+  color: white;
+  padding: 15px;
+  border-radius: 30px;
+
+}
+
+.Disciplinas ul {
+  list-style-type: none
+}
+
+.Disciplinas :hover {
+  background-color: #aab8f8;
+  transition: .5s;
+  border-radius: 30px;
+}
+
+
+footer {
+  background-color: rgb(71, 55, 109);
+  color: white;
+  padding: 20px 30px;
+}
+
+footer .fatec {
+  float: left;
+  width: 150px;
+  height: auto;
+}
+
+footer .insta {
+  float: right;
+  width: 100px;
+  height: auto;
+}
+
+footer p {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.Menu img {
+  float: left;
+  width: 100px;
+  height: auto;
+}
+
+footer .fateclins {
+  color: #fff; 
+  transition: .5s;
+}
+
+footer .fateclins:hover{
+ color:  rgb(137, 208, 236);
+}
+
+@media screen and (max-width: 500px) {
+
+  .Menu {
+    text-align: center;
+  }
+
+  .Qualificações,
+  .Cursos {
+    padding: 20px;
+    margin: 10px auto;
+  }
+
+  .Disciplinas {
+    padding: 20px 10px;
+  }
+
+  .Disciplinas ul {
+    padding: 0;
+  }
+
+  .Disciplinas li,
+  .Disciplinas a li {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  footer .fatec,
+  footer .insta {
+    margin: 10px auto;
+    width: 80px;
+  }
+
+  footer p,
+  footer .fateclins {
+    text-align: center;
+    margin: 5px 0;
+  }
+}

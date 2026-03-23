@@ -1,0 +1,148 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #ffffff;
+
+}
+
+.Menu {
+    background: rgb(71, 55, 109);
+    line-height: 100px;
+    color: white;
+}
+
+.Menu img {
+    float: left;
+    width: 100px;
+    height: auto;
+}
+
+.Menu a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-style: italic;
+    text-transform: uppercase;
+    transition: .5s
+}
+
+.Menu a:hover {
+    color: rgb(137, 208, 236);
+}
+
+.TrabalhosDestaque {
+    padding: 50px 20px;
+    background: #c8c8ec;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(71, 55, 109);
+}
+
+.TrabalhosDestaque p {
+    color: rgb(41, 40, 40);
+}
+
+.trabalhos {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    transition: .5s;
+}
+
+.Design {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    transition: .5s;
+}
+
+.Interdisciplinar {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    transition: .5s;
+}
+
+.trabalhos:hover,
+.Design:hover,
+.Interdisciplinar:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.TrabalhosDestaque a {
+    display: inline-block;
+    text-decoration: none;
+    background: rgb(71, 55, 109);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: .5s;
+}
+
+
+.TrabalhosDestaque a:hover {
+    background: rgb(137, 208, 236);
+}
+
+footer {
+    background-color: rgb(71, 55, 109);
+    color: white;
+    padding: 20px 30px;
+}
+
+footer .fatec {
+    float: left;
+    width: 150px;
+    height: auto;
+}
+
+footer .insta {
+    float: right;
+    width: 100px;
+    height: auto;
+}
+
+footer p {
+    text-align: center;
+    margin-top: 80px;
+}
+
+footer .fateclins {
+  color: #fff; 
+  transition: .5s;
+}
+
+footer .fateclins:hover{
+ color:  rgb(137, 208, 236);
+}
+
+@media screen and (max-width: 500px) {
+    .Menu {
+    text-align: center;
+  }
+
+    .TrabalhosDestaque {
+        padding: 20px 10px;
+    }
+
+    .TrabalhosDestaque section {
+        margin: 15px auto;
+        width: 90%; 
+    }
+
+   footer .fatec,
+  footer .insta {
+    margin: 10px auto;
+    width: 80px;
+  }
+
+  footer p,
+  footer .fateclins {
+    text-align: center;
+    margin: 5px 0;
+  }
+}
